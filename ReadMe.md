@@ -1,5 +1,5 @@
 ---
-dv_is_a_: "[[../../../Geography/Place/Administrative_Area/Country|Country]]"
+dv_is_a_: "[[../../../../Geography/Place/Administrative_Area/Country|Country]]"
 dv_has_place_longitude: 17.6996
 dv_has_place_latitude: 52.0027
 dv_has_name: Poland
@@ -14,7 +14,7 @@ dv_ISO2: PL
 dv_ISO3: POL
 dv_is_:
   same_as:
-  - '[[../../../../WikiData/WD~Poland,36|WD~Poland,36]]'
+  - '[[../../../../../WikiData/WD~Poland,36|WD~Poland,36]]'
   - '[[/_Standards/Earth/Continent/Europe/Europe~East/Poland|Poland]]'
   - '[[/_public/Earth/Continent/Europe/Europe~East/Poland.public|Poland.public]]'
   - '[[/_internal/Earth/Continent/Europe/Europe~East/Poland.internal|Poland.internal]]'
@@ -24,8 +24,8 @@ dv_is_:
   - '[[/_secret/Earth/Continent/Europe/Europe~East/Poland.secret|Poland.secret]]'
 dv_has_:
   image_for_:
-    flag: '[[./Poland/Flag_of_Poland.svg|Flag_of_Poland.svg|200]]'
-    coat_of_arms: '[[./Poland/Coat_of_arms_of_Poland.svg|Coat_of_arms_of_Poland.svg|150]]'
+    flag: '[[Flag_of_Poland.svg|Flag_of_Poland.svg|200]]'
+    coat_of_arms: '[[Coat_of_arms_of_Poland.svg|Coat_of_arms_of_Poland.svg|150]]'
   name_:
     ab: Польша
     ace: Polandia
@@ -379,7 +379,7 @@ dv_has_:
     zh_tw: 波蘭
     zu: IPolandi
   sound_of_:
-    anthem: '[[../../../../../_public/xLarge.public/National-Anthem/Anthem-Poland.mp3|Anthem-Poland.mp3]]'
+    anthem: '[[../../../../../../_public/xLarge.public/National-Anthem/Anthem-Poland.mp3|Anthem-Poland.mp3]]'
   url_for_:
     code_repository: https://github.com/SpocWiki/Europe-Poland
 dv_ISO4217-currency_alphabetic: PLN
@@ -403,7 +403,7 @@ dv_UNTERM_Chinese_Formal: 波兰共和国
 dv_UNTERM_French_Formal: la République de Pologne
 dv_UNTERM_Russian: Польша
 dv_UNTERM_Russian_Formal: Республика Польша
-dv_Region_Name: '[[../../Europe|Europe]]'
+dv_Region_Name: '[[../../../Europe|Europe]]'
 dv_Intermediate_Region_Name: '[[Poland]]'
 dv_Sub-region_Name: '[[Eastern Europe]]'
 dv_Region: 150
@@ -426,13 +426,13 @@ dv_Developed_:
 dv_ISO3166-1-numeric: 616
 dv_Area-Total: 312685
 dv_Area-Land: 304220
-dv_has_place_continent: '[[../../Europe|Europe]]'
+dv_has_place_continent: '[[../../../Europe|Europe]]'
 dv_VehicleCode: PL
-dv_Capital: '[[Poland/Provinces~Poland/Masovian/counties~Mazowieckie/Warszawa|Warszawa]]'
+dv_Capital: '[[Provinces~Poland/Masovian/counties~Mazowieckie/Warszawa|Warszawa]]'
 dv_Alcohol-l: 13.3
 dv_Language-Id: 494
 dv_is_same_as:
-- '[[../../../../WikiData/WD~Poland,36|WD~Poland,36]]'
+- '[[../../../../../WikiData/WD~Poland,36|WD~Poland,36]]'
 - '[[/_Standards/Earth/Continent/Europe/Europe~East/Poland|Poland]]'
 - '[[/_public/Earth/Continent/Europe/Europe~East/Poland.public|Poland.public]]'
 - '[[/_internal/Earth/Continent/Europe/Europe~East/Poland.internal|Poland.internal]]'
@@ -441,9 +441,9 @@ dv_is_same_as:
 - '[[/_personal/Earth/Continent/Europe/Europe~East/Poland.personal|Poland.personal]]'
 - '[[/_secret/Earth/Continent/Europe/Europe~East/Poland.secret|Poland.secret]]'
 dv_has_url_for_code_repository: https://github.com/SpocWiki/Europe-Poland
-dv_has_image_for_flag: '[[./Poland/Flag_of_Poland.svg|Flag_of_Poland.svg|200]]'
-dv_has_image_for_coat_of_arms: '[[./Poland/Coat_of_arms_of_Poland.svg|Coat_of_arms_of_Poland.svg|150]]'
-dv_has_sound_of_anthem: '[[../../../../../_public/xLarge.public/National-Anthem/Anthem-Poland.mp3|Anthem-Poland.mp3]]'
+dv_has_image_for_flag: '[[Flag_of_Poland.svg|Flag_of_Poland.svg|200]]'
+dv_has_image_for_coat_of_arms: '[[Coat_of_arms_of_Poland.svg|Coat_of_arms_of_Poland.svg|150]]'
+dv_has_sound_of_anthem: '[[../../../../../../_public/xLarge.public/National-Anthem/Anthem-Poland.mp3|Anthem-Poland.mp3]]'
 dv_developed_developing_countries: Developed
 aliases:
 - A' Phòlainn
@@ -650,7 +650,7 @@ tags:
 Languages:
 - pl
 member_of:
-- '[[../../../../WikiData/WD~Organization_for_Security_and_Co-operation_in_Europe,81299|WD~Organization_for_Security_and_Co-operation_in_Europe,81299]]'
+- '[[../../../../../WikiData/WD~Organization_for_Security_and_Co-operation_in_Europe,81299|WD~Organization_for_Security_and_Co-operation_in_Europe,81299]]'
 - '[[/_Standards/WikiData/WD~World_Meteorological_Organization,170424|WD~World_Meteorological_Organization,170424]]'
 - '[[/_Standards/WikiData/WD~World_Intellectual_Property_Organization,177773|WD~World_Intellectual_Property_Organization,177773]]'
 - '[[/_Standards/WikiData/WD~International_Bank_for_Reconstruction_and_Development,191384|WD~International_Bank_for_Reconstruction_and_Development,191384]]'
@@ -1164,7 +1164,7 @@ defaultZoom: 5
 
 ```leaflet
 id: Poland_Topological
-image: [[../../../../../_public/xLarge.public/Earth/Earth-Topological.png|Earth-Topological.png]]
+image: [[../../../../../../_public/xLarge.public/Earth/Earth-Topological.png|Earth-Topological.png]]
 bounds:
   - [-90, -180]
   - [90, 180]
@@ -1200,7 +1200,7 @@ is_a = `=this.dv_is_a_`
 
 > [!info] This Article is only a Stub. 
 For more Details, check out [this Git-Repository](https://github.com/SpocWiki/Europe-Poland)
-into a Subfolder named `Poland`, so that this Link into the Sub-Repository works: [[Poland/ReadMe|ReadMe]] 
+into a Subfolder named `Poland`, so that this Link into the Sub-Repository works: [[ReadMe|ReadMe]] 
 
 has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 
@@ -1210,24 +1210,24 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 
 Numbers are of 2022-06 
 
-| [[Poland/Provinces~Poland\|Voivodeship]]                             | Pop/M |   kkm² | GDP/G€ | GDPpP/k€ | HDI   | Notable Properties                                   |
+| [[Provinces~Poland/|Voivodeship]]                             | Pop/M |   kkm² | GDP/G€ | GDPpP/k€ | HDI   | Notable Properties                                   |
 | -------------------------------------------------------------------- | ----: | -----: | -----: | -------: | ----- | ---------------------------------------------------- |
-| [[Poland/Provinces~Poland/Masovian\|Masovian]]                       | 5.425 | 35.559 |    112 |   20.650 | 0.931 | Capital region; economic and political center        |
-| [[Poland/Provinces~Poland/Silesian\|Silesian]]                                                             | 4.492 | 12.333 |     60 |   13.360 | 0.896 | Industrial heartland; dense urban population         |
-| [[Poland/Provinces~Poland/Greater_Poland\|Greater Poland]]                                                       | 3.496 | 29.826 |     45 |   12.880 | 0.894 | Historical region; strong agricultural sector        |
-| [[Poland/Provinces~Poland/Lesser_Poland\|Lesser Poland]]                                                        | 3.410 | 15.183 |     40 |   11.730 | 0.891 | Cultural heritage; tourism and education hub         |
-| [[Poland/Provinces~Poland/Lower_Silesian\|Lower Silesian]]                                                       | 2.891 | 19.947 |     38 |   13.150 | 0.889 | Economic growth; technology and innovation center    |
-| [[Poland/Provinces~Poland/Łódź,Province\|Łódź]]                                                                 | 2.438 | 18.219 |     30 |   12.310 | 0.887 | Textile industry; central location                   |
-| [[Poland/Provinces~Poland/Pomeranian\|Pomeranian]]                   | 2.347 | 18.323 |     28 |   11.930 | 0.881 | Baltic Sea access; shipbuilding and maritime economy |
-| [[Poland/Provinces~Poland/Lublin,Province\|Lublin]]                  | 2.095 | 25.123 |     22 |   10.500 | 0.875 | Agricultural region; cultural traditions             |
-| [[Poland/Provinces~Poland/Subcarpathian\|Subcarpathian]]             | 2.121 | 17.846 |     20 |    9.430 | 0.874 | Scenic landscapes; aviation industry                 |
-| [[Poland/Provinces~Poland/Kuyavian-Pomeranian\|Kuyavian-Pomeranian]] | 2.062 | 17.971 |     24 |   11.640 | 0.873 | Mixed economy; historical cities                     |
-| [[Poland/Provinces~Poland/West_Pomeranian\|West Pomeranian]]                                                      | 1.688 | 22.905 |     20 |   11.850 | 0.872 | Ports and shipyards; tourism                         |
-| [[Poland/Provinces~Poland/Warmian-Masurian\|Warmian-Masurian]]       | 1.416 | 24.173 |     15 |   10.590 | 0.871 | Lakes and forests; tourism and agriculture           |
-| [[Poland/Provinces~Poland/Podlachian\|Podlaskie]]                                                            | 1.173 | 20.187 |     12 |   10.230 | 0.869 | Natural reserves; multicultural heritage             |
-| [[Poland/Provinces~Poland/Świętokrzyskie\|Świętokrzyskie]]           | 1.225 | 11.710 |     13 |   10.610 | 0.865 | Mountains and mineral resources                      |
-| [[Poland/Provinces~Poland/Opole\|Opole]]                             | 0.977 |  9.412 |     11 |   11.260 | 0.863 | German minority; agriculture and industry            |
-| [[Poland/Provinces~Poland/Lubusz\|Lubusz]]                           | 1.007 | 13.988 |     12 |   11.920 | 0.853 | Forested areas; cross-border trade                   |
+| [[Provinces~Poland/Masovian/|Masovian]]                       | 5.425 | 35.559 |    112 |   20.650 | 0.931 | Capital region; economic and political center        |
+| [[Provinces~Poland/Silesian/|Silesian]]                                                             | 4.492 | 12.333 |     60 |   13.360 | 0.896 | Industrial heartland; dense urban population         |
+| [[Provinces~Poland/Greater_Poland/|Greater Poland]]                                                       | 3.496 | 29.826 |     45 |   12.880 | 0.894 | Historical region; strong agricultural sector        |
+| [[Provinces~Poland/Lesser_Poland/|Lesser Poland]]                                                        | 3.410 | 15.183 |     40 |   11.730 | 0.891 | Cultural heritage; tourism and education hub         |
+| [[Provinces~Poland/Lower_Silesian/|Lower Silesian]]                                                       | 2.891 | 19.947 |     38 |   13.150 | 0.889 | Economic growth; technology and innovation center    |
+| [[Provinces~Poland/Łódź,Province/|Łódź]]                                                                 | 2.438 | 18.219 |     30 |   12.310 | 0.887 | Textile industry; central location                   |
+| [[Provinces~Poland/Pomeranian/|Pomeranian]]                   | 2.347 | 18.323 |     28 |   11.930 | 0.881 | Baltic Sea access; shipbuilding and maritime economy |
+| [[Provinces~Poland/Lublin,Province/|Lublin]]                  | 2.095 | 25.123 |     22 |   10.500 | 0.875 | Agricultural region; cultural traditions             |
+| [[Provinces~Poland/Subcarpathian/|Subcarpathian]]             | 2.121 | 17.846 |     20 |    9.430 | 0.874 | Scenic landscapes; aviation industry                 |
+| [[Provinces~Poland/Kuyavian-Pomeranian/|Kuyavian-Pomeranian]] | 2.062 | 17.971 |     24 |   11.640 | 0.873 | Mixed economy; historical cities                     |
+| [[Provinces~Poland/West_Pomeranian/|West Pomeranian]]                                                      | 1.688 | 22.905 |     20 |   11.850 | 0.872 | Ports and shipyards; tourism                         |
+| [[Provinces~Poland/Warmian-Masurian/|Warmian-Masurian]]       | 1.416 | 24.173 |     15 |   10.590 | 0.871 | Lakes and forests; tourism and agriculture           |
+| [[Provinces~Poland/Podlachian/|Podlaskie]]                                                            | 1.173 | 20.187 |     12 |   10.230 | 0.869 | Natural reserves; multicultural heritage             |
+| [[Provinces~Poland/Świętokrzyskie/|Świętokrzyskie]]           | 1.225 | 11.710 |     13 |   10.610 | 0.865 | Mountains and mineral resources                      |
+| [[Provinces~Poland/Opole/|Opole]]                             | 0.977 |  9.412 |     11 |   11.260 | 0.863 | German minority; agriculture and industry            |
+| [[Provinces~Poland/Lubusz/|Lubusz]]                           | 1.007 | 13.988 |     12 |   11.920 | 0.853 | Forested areas; cross-border trade                   |
 
 ### #has_/image_for_/flag 
 
@@ -1242,15 +1242,15 @@ Population in 1000s as of @2024
 
 | City                                                                                                                                         | Voivodeship                                                          | Pop/k |
 | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- | ---: |
-| [[Poland/Provinces~Poland/Masovian/counties~Mazowieckie/Warszawa\|Warszawa]]                                                                 | [[Poland/Provinces~Poland/Masovian\|Masovian]]                       | 1860 |
-| [[Poland/Provinces~Poland/Lesser_Poland/counties~Małopolskie/Kraków,City\|Krakau]]                                                                                | [[Poland/Provinces~Poland/Lesser_Poland\|Lesser_Poland]]             |  800 |
-| [[Poland/Provinces~Poland/Łódź,Province/counties~Łódzkie/Lodz-city\|Lodz-city]]                                                              | [[Poland/Provinces~Poland/Łódź,Province\|Łódź]]                      |  660 |
-| [[Poland/Provinces~Poland/Lower_Silesian/counties~Dolnośląskie/Wrocław/cities~Wrocław/Kąty_Wrocławskie\|Wrocław]]                            | [[Poland/Provinces~Poland/Lower_Silesian\|Lower_Silesian]]           |  640 |
-| [[Poland/Provinces~Poland/Greater_Poland/City/Poznań\|Poznań]]                                                                               | [[Poland/Provinces~Poland/Greater_Poland\|Greater_Poland]]           |  540 |
-| [[Poland/Provinces~Poland/Pomeranian/counties~Pomorskie/Gdańsk/cities~Gdańsk/Gdańsk,City\|Gdańsk]]                                           | [[Poland/Provinces~Poland/Pomeranian\|Pomeranian]]                   |  470 |
-| [[Poland/Provinces~Poland/West_Pomeranian/counties~Zachodniopomorskie/Szczecin,County/Stettin\|Szczecin]]                                    | [[Poland/Provinces~Poland/West_Pomeranian\|West_Pomeranian]]         |  400 |
-| [[Poland/Provinces~Poland/Kuyavian-Pomeranian/counties~Kujawsko-Pomorskie/Bydgoszcz,County/cities~Bydgoszcz/Bydgoszcz~City\|Bydgoszcz~City]] | [[Poland/Provinces~Poland/Kuyavian-Pomeranian\|Kuyavian-Pomeranian]] |  350 |
-| [[Poland/Provinces~Poland/Lublin,Province/counties~Lubelskie/Lublin,County/cities~Lublin/Lublin~City\|Lublin~City]]                          | [[Poland/Provinces~Poland/Lublin,Province\|Lublin,Province]]         |  340 |
+| [[Provinces~Poland/Masovian/counties~Mazowieckie/Warszawa/|Warszawa]]                                                                 | [[Provinces~Poland/Masovian/|Masovian]]                       | 1860 |
+| [[Provinces~Poland/Lesser_Poland/counties~Małopolskie/Kraków,City/|Krakau]]                                                                                | [[Provinces~Poland/Lesser_Poland/|Lesser_Poland]]             |  800 |
+| [[Provinces~Poland/Łódź,Province/counties~Łódzkie/Lodz-city/|Lodz-city]]                                                              | [[Provinces~Poland/Łódź,Province/|Łódź]]                      |  660 |
+| [[Provinces~Poland/Lower_Silesian/counties~Dolnośląskie/Wrocław/cities~Wrocław/Kąty_Wrocławskie/|Wrocław]]                            | [[Provinces~Poland/Lower_Silesian/|Lower_Silesian]]           |  640 |
+| [[Provinces~Poland/Greater_Poland/City/Poznań/|Poznań]]                                                                               | [[Provinces~Poland/Greater_Poland/|Greater_Poland]]           |  540 |
+| [[Provinces~Poland/Pomeranian/counties~Pomorskie/Gdańsk/cities~Gdańsk/Gdańsk,City/|Gdańsk]]                                           | [[Provinces~Poland/Pomeranian/|Pomeranian]]                   |  470 |
+| [[Provinces~Poland/West_Pomeranian/counties~Zachodniopomorskie/Szczecin,County/Stettin/|Szczecin]]                                    | [[Provinces~Poland/West_Pomeranian/|West_Pomeranian]]         |  400 |
+| [[Provinces~Poland/Kuyavian-Pomeranian/counties~Kujawsko-Pomorskie/Bydgoszcz,County/cities~Bydgoszcz/Bydgoszcz~City/|Bydgoszcz~City]] | [[Provinces~Poland/Kuyavian-Pomeranian/|Kuyavian-Pomeranian]] |  350 |
+| [[Provinces~Poland/Lublin,Province/counties~Lubelskie/Lublin,County/cities~Lublin/Lublin~City/|Lublin~City]]                          | [[Provinces~Poland/Lublin,Province/|Lublin,Province]]         |  340 |
 
 
 ## #has_/text_of_/abstract  
@@ -1261,7 +1261,7 @@ Population in 1000s as of @2024
 > and is the fifth-most populous member state of the European Union. 
 > 
 > [[Warsaw]] is the nation's capital and largest metropolis. 
-> Other major cities include [[Poland/Provinces~Poland/Lesser_Poland/counties~Małopolskie/Kraków,City|Kraków,City]], [[Wrocław]], [[Poland/Provinces~Poland/Łódź,Province|Łódź,Province]], [[Poznań]], and [[Gdańsk]].
+> Other major cities include [[Provinces~Poland/Lesser_Poland/counties~Małopolskie/Kraków,City|Kraków,City]], [[Wrocław]], [[Provinces~Poland/Łódź,Province|Łódź,Province]], [[Poznań]], and [[Gdańsk]].
 >
 > Poland has a temperate transitional climate, 
 > and its territory traverses the Central European Plain, 
@@ -1323,8 +1323,8 @@ Population in 1000s as of @2024
 > 
 > The country has 17 UNESCO World Heritage Sites, 15 of which are cultural. 
 > Poland is a founding member state of the United Nations, 
-> as well as a member of the [[../../../../WikiData/WD~World Trade Organization|WD~World Trade Organization]], [[../../../../../Knowledge/Literature/Workshop-Tactics/Ideation-Workshop/OECD|OECD]], [[../../../../Society/Agent/Community/Organization/International_Organization/Military_Alliance/NATO|NATO]], 
-> and the [[../EU(European_Union)|European Union]] (including the [[../Schengen-Area|Schengen-Area]]).
+> as well as a member of the [[../../../../../WikiData/WD~World Trade Organization|WD~World Trade Organization]], [[../../../../../../Knowledge/Literature/Workshop-Tactics/Ideation-Workshop/OECD|OECD]], [[../../../../../Society/Agent/Community/Organization/International_Organization/Military_Alliance/NATO|NATO]], 
+> and the [[../../EU(European_Union)|European Union]] (including the [[../../Schengen-Area|Schengen-Area]]).
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/Poland) 
 
